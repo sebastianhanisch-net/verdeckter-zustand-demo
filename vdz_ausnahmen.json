@@ -1,0 +1,343 @@
+{
+ "sichtbar": [
+  {
+   "q": 85,
+   "vstern": 19.37135895,
+   "vblind": -20.00000923,
+   "vdet": -20.0,
+   "vstoch": -20.0
+  },
+  {
+   "q": 90,
+   "vstern": 33.14249715,
+   "vblind": -20.00000923,
+   "vdet": -20.0,
+   "vstoch": -20.0
+  },
+  {
+   "q": 905,
+   "vstern": 34.30962182,
+   "vblind": -20.00000923,
+   "vdet": -14.64102564,
+   "vstoch": -14.64102564
+  },
+  {
+   "q": 91,
+   "vstern": 35.43926167,
+   "vblind": -20.00000923,
+   "vdet": -9.28205128,
+   "vstoch": -9.28205128
+  },
+  {
+   "q": 92,
+   "vstern": 37.5868587,
+   "vblind": -20.00000923,
+   "vdet": 1.43589744,
+   "vstoch": 1.43589744
+  },
+  {
+   "q": 95,
+   "vstern": 43.1510565,
+   "vblind": -20.00000923,
+   "vdet": 33.58974359,
+   "vstoch": 33.58974359
+  },
+  {
+   "q": 99,
+   "vstern": 76.46152972,
+   "vblind": -20.00000923,
+   "vdet": 76.46153846,
+   "vstoch": 76.46153846
+  }
+ ],
+ "uhr": [
+  {
+   "q": 70,
+   "h": 4,
+   "vstern": -2.9,
+   "vblind": -4.0,
+   "vuhr": -4.0
+  },
+  {
+   "q": 70,
+   "h": 6,
+   "vstern": -3.2368,
+   "vblind": -6.0,
+   "vuhr": -6.0
+  },
+  {
+   "q": 70,
+   "h": 8,
+   "vstern": -3.73299,
+   "vblind": -8.0,
+   "vuhr": -8.0
+  },
+  {
+   "q": 70,
+   "h": 12,
+   "vstern": -4.89854821,
+   "vblind": -12.0,
+   "vuhr": -12.0
+  },
+  {
+   "q": 85,
+   "h": 4,
+   "vstern": 2.42125,
+   "vblind": -4.0,
+   "vuhr": -4.0
+  },
+  {
+   "q": 85,
+   "h": 6,
+   "vstern": 5.61881875,
+   "vblind": -6.0,
+   "vuhr": -6.0
+  },
+  {
+   "q": 85,
+   "h": 8,
+   "vstern": 7.09661553,
+   "vblind": -8.0,
+   "vuhr": -8.0
+  },
+  {
+   "q": 85,
+   "h": 12,
+   "vstern": 11.90334294,
+   "vblind": -12.0,
+   "vuhr": -12.0
+  },
+  {
+   "q": 95,
+   "h": 4,
+   "vstern": 7.0,
+   "vblind": -4.0,
+   "vuhr": 7.0
+  },
+  {
+   "q": 95,
+   "h": 6,
+   "vstern": 13.4854,
+   "vblind": -6.0,
+   "vuhr": 10.5
+  },
+  {
+   "q": 95,
+   "h": 8,
+   "vstern": 17.6283885,
+   "vblind": -8.0,
+   "vuhr": 14.0
+  },
+  {
+   "q": 95,
+   "h": 12,
+   "vstern": 27.18102001,
+   "vblind": -12.0,
+   "vuhr": 21.0
+  },
+  {
+   "q": 99,
+   "h": 4,
+   "vstern": 15.8,
+   "vblind": -4.0,
+   "vuhr": 15.8
+  },
+  {
+   "q": 99,
+   "h": 6,
+   "vstern": 23.7,
+   "vblind": -6.0,
+   "vuhr": 23.7
+  },
+  {
+   "q": 99,
+   "h": 8,
+   "vstern": 31.6,
+   "vblind": -8.0,
+   "vuhr": 31.6
+  },
+  {
+   "q": 99,
+   "h": 12,
+   "vstern": 47.4,
+   "vblind": -12.0,
+   "vuhr": 47.4
+  }
+ ],
+ "schicht_gang": [
+  {
+   "q": 90,
+   "h": 8,
+   "vstern": 12.36137832,
+   "vblind": 8.21174,
+   "vdet": -8.0,
+   "vstoch": 0.52700161,
+   "vuhr": 10.37487778
+  },
+  {
+   "q": 100,
+   "h": 8,
+   "vstern": 17.20500681,
+   "vblind": 8.21174,
+   "vdet": -8.0,
+   "vstoch": 2.97510833,
+   "vuhr": 16.03281775
+  }
+ ],
+ "start": {
+  "gleichverteilt": {
+   "vstern": 34.06382416,
+   "vblind": 17.7308666,
+   "vdet": -20.0,
+   "vstoch": 3.2154601,
+   "ok": true
+  },
+  "Zelle 0": {
+   "vstern": 31.76398282,
+   "vblind": 16.54505553,
+   "vdet": -20.0,
+   "vstoch": -0.34312367,
+   "ok": true
+  },
+  "Zelle 1": {
+   "vstern": 35.00741921,
+   "vblind": 19.25691165,
+   "vdet": -20.0,
+   "vstoch": 2.78943534,
+   "ok": true
+  },
+  "Zelle 2": {
+   "vstern": 38.57939321,
+   "vblind": 21.93657693,
+   "vdet": -20.0,
+   "vstoch": 5.13781649,
+   "ok": true
+  },
+  "Zelle 3": {
+   "vstern": 42.73163993,
+   "vblind": 26.8443228,
+   "vdet": -9.0,
+   "vstoch": 10.63880913,
+   "ok": true
+  },
+  "Zelle 0 oder 3": {
+   "vstern": 33.49656085,
+   "vblind": 17.35002375,
+   "vdet": -20.0,
+   "vstoch": 2.47792764,
+   "ok": true
+  }
+ },
+ "gamma": {
+  "0.8": {
+   "vstern": 5.64091791,
+   "vblind": 2.01076753,
+   "vdet": -5.0,
+   "vstoch": -0.24681071,
+   "ok": true
+  },
+  "0.9": {
+   "vstern": 15.06264602,
+   "vblind": 7.23988996,
+   "vdet": -10.0,
+   "vstoch": 0.88367949,
+   "ok": true
+  },
+  "0.95": {
+   "vstern": 34.06382416,
+   "vblind": 17.7308666,
+   "vdet": -20.0,
+   "vstoch": 3.2154601,
+   "ok": true
+  },
+  "0.99": {
+   "vstern": 185.86105887,
+   "vblind": 104.74491191,
+   "vdet": -100.0,
+   "vstoch": 22.03060019,
+   "ok": true
+  }
+ },
+ "blindplan": [
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.25
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.475
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.7
+  },
+  {
+   "aktion": "abliefern",
+   "eindeutig": true,
+   "p_ziel": 0.925
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.23125
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.50035
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.720243
+  },
+  {
+   "aktion": "abliefern",
+   "eindeutig": true,
+   "p_ziel": 0.930293
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.232573
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.498577
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.718818
+  },
+  {
+   "aktion": "abliefern",
+   "eindeutig": true,
+   "p_ziel": 0.929921
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.23248
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.498702
+  },
+  {
+   "aktion": "rechts",
+   "eindeutig": true,
+   "p_ziel": 0.718918
+  },
+  {
+   "aktion": "abliefern",
+   "eindeutig": true,
+   "p_ziel": 0.929947
+  }
+ ]
+}
