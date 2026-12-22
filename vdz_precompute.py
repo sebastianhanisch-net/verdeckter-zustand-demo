@@ -50,6 +50,10 @@ def berechne(welt, q_prozent):
         vs = fest.wert
         pi = np.eye(P.A)[fest.voll]
         a0 = int(fest.praefix[0][0])
+    if q_prozent == 50:
+        # Die Meldung ist dann reiner Zufall, es wirkt nur der Mittelwert über die Meldungen. Alle gleichwertigen Aufteilungen
+        # haben denselben Wert; die Suche findet je nach Rechner eine andere. Angegeben wird die für jede Meldung gleiche.
+        pi = np.tile(np.mean(pi, axis=0), (P.O, 1))
     return {
         "welt": welt,
         "q": q_prozent,

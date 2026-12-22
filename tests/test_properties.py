@@ -62,6 +62,15 @@ def test_gang_datei_stimmt_mit_neu_gerechneten_werten(q):
     assert np.allclose(neu["pi"], alt["pi"], atol=0.02)
 
 
+def test_bei_zufallsmeldung_haengt_die_angegebene_regel_nicht_von_der_meldung_ab():
+    """q = 50 %: Die Meldung trägt nichts, die angegebene Regel ist für beide Meldungen gleich und hat den gespeicherten Wert."""
+    zeile = pre.lade_gang()["zeilen"]["50"]
+    neu = pre.berechne("gang", 50)
+    for pi in (zeile["pi"], neu["pi"]):
+        assert np.allclose(pi[0], pi[1])
+    assert neu["vstoch"] == pytest.approx(zeile["vstoch"], abs=0.01)
+
+
 def test_gang_datei_enthaelt_alle_reglerstellen():
     zeilen = pre.lade_gang()["zeilen"]
     assert set(map(str, C.Q_STUFEN)) <= set(zeilen)

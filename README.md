@@ -83,7 +83,7 @@ Ein Durchgang „hören, dann die andere Tür öffnen“ bringt −1 + 0,95 · (
 
 ## Tests
 
-177 Tests (`pytest`): die eigene Markov-Kette gegen die Regler-Bewertung des Kerns, gegen eine Vollaufzählung, gegen scipy mit Mehrfachstart und gegen eine Simulation; Handrechnungen mit Brüchen; Eigenschaften (blind ≤ Optimum ≤ Zustand bekannt, fest ≤ gewürfelt); die Ergebniszahlen dieser Seite; die App in jeder Reglerstellung.
+178 Tests (`pytest`): die eigene Markov-Kette gegen die Regler-Bewertung des Kerns, gegen eine Vollaufzählung, gegen scipy mit Mehrfachstart und gegen eine Simulation; Handrechnungen mit Brüchen; Eigenschaften (blind ≤ Optimum ≤ Zustand bekannt, fest ≤ gewürfelt); die Ergebniszahlen dieser Seite; die App in jeder Reglerstellung.
 
 ```
 pip install -r requirements-dev.txt
