@@ -67,7 +67,7 @@ Ein Durchgang „hören, dann die andere Tür öffnen“ bringt −1 + 0,95 · (
 
 ## Grenzen
 
-* Zwei kleine Welten. Die Parameter des Tigers (Hören −1, Öffnen +10 / −100, Gehör 0,85, Neustart) folgen Cassandra, Kaelbling und Littman (1994) und dem R-Paket `pomdp`; der Gang ist selbst gebaut. Die Ergebnisse sind selbst gerechnet; eine Literaturzahl dafür haben wir nicht gelesen.
+* Zwei kleine Welten. Die Parameter des Tigers (Hören −1, Öffnen +10 / −100, Gehör 0,85, Neustart) folgen [Kaelbling, Littman und Cassandra (1998)](https://people.csail.mit.edu/lpk/papers/aij98-pomdp.pdf), Abschnitt 5.1; das Tiger-Problem steht schon bei [Cassandra, Kaelbling und Littman (1994)](https://cdn.aaai.org/AAAI/1994/AAAI94-157.pdf), dort mit Gehör 0,85 und Neustart, ohne Punktwerte. Der Gang ist selbst gebaut. Die Ergebnisse sind selbst gerechnet.
 * „Gewürfelt“ ist eine lokale Suche: Ihr Ertrag ist eine untere Schranke für die beste gewürfelte Policy.
 * Die Demo sagt, dass die letzte Meldung nicht reicht, nicht, wie viel Gedächtnis nötig ist.
 * Alle Balken gelten im Dauerbetrieb; in einer festen Schicht und mit Uhr sieht es anders aus.

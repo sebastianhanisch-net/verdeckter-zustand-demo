@@ -198,7 +198,7 @@ st.markdown(
     """
 | Annahme | Was das bedeutet |
 |---|---|
-| **Zwei kleine Welten** | Die Zahlen des Tigers kommen aus der Literatur, der Gang ist selbst gebaut. |
+| **Zwei kleine Welten** | Punktwerte und Hörgenauigkeit des Tigers stammen aus [Kaelbling, Littman und Cassandra (1998)](https://people.csail.mit.edu/lpk/papers/aij98-pomdp.pdf), Abschnitt 5.1; der Gang ist selbst gebaut. |
 | **Reaktiv = nur die letzte Meldung** | Die Demo sagt, dass die letzte Meldung nicht reicht, nicht, wie viel Gedächtnis nötig ist. |
 | **Gewürfelt = gefundene Policy** | Die beste gewürfelte Policy kommt aus einer lokalen Suche; ihr Ertrag ist eine untere Schranke, besser könnte es noch gehen. |
 | **Dauerbetrieb** | Die Balken gelten für unendlich viele Schritte mit Abzinsung 0,95; in einer festen Schicht und mit Uhr sieht es anders aus (Aufklapper oben). |
